@@ -1,5 +1,8 @@
 # LcSolrSortable
 
+[![Lint and Test](https://github.com/tulibraries/lc_solr_sortable/actions/workflows/lint-test.yml/badge.svg?branch=main)](https://github.com/tulibraries/lc_solr_sortable/actions/workflows/lint-test.yml)
+[![Coverage Status](https://coveralls.io/repos/github/tulibraries/lc_solr_sortable/badge.svg?branch=main)](https://coveralls.io/github/tulibraries/lc_solr_sortable?branch=main)
+
 This module provides a method which will convert Library of Congress call numbers into alphabetic strings that can easily sorted by Solr.
 
 ## Installation
